@@ -1,6 +1,6 @@
 # Blinkit Sales Dashboard (Tableau)
 
-I built this interactive Tableau dashboard to look at Blinkit's sales, orders, rating, and how different outlets and product types are doing.
+I built this interactive Tableau dashboard to look at Blinkit's sales, orders, ratings, and how different outlets and product types are doing.
 
 ![Blinkit Dashboard](blinkit_dashboard_image.png)
 
@@ -19,6 +19,14 @@ I built this interactive Tableau dashboard to look at Blinkit's sales, orders, r
 ## Data Cleaning in MS-Excel
 I included both the raw and cleaned Excel files here. Before building the dashboard, I cleaned (standardized) up the `Item Fat Content` column so the labels matched properly (turning short forms like `LF`, `low fat`, and `reg` into `Low Fat` and `Regular`) and filled nearly 1400 blank item weights with appropriate values leaving only 4 blank. 
 I also left `Item Weight` out of the charts because it did not seem to drive sales per item and it did not add much decision-making value to a sales dashboard. Leaving it out helped the layout stay clean and easy to read.
+
+## Key Findings
+- Fruits & Vegetables exhibits the highest sales among item categories; meanwhile, seafood was among the lowest in sales.
+- Supermarket Type 1 generated the highest total sales among outlet types.
+- Tier 3 outlets recorded the highest sales among location tiers.
+- The medium-sized outlet produced considerably more sales than the other outlet sizes. 
+- Low-fat food generated more sales than regular food.
+  
 
 ## Files Here
 - `Blinkit_dashboard.twbx` – The Tableau file with the data saved inside
