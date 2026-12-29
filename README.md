@@ -33,5 +33,3 @@ I also left `Item Weight` out of the charts because it did not seem to drive sal
 - `Blinkit_raw_data.xlsx` – The original dataset
 - `Cleaned_Blinkit_data.xlsx` – The cleaned dataset used in the dashboard
 - `blinkit_dashboard_image.png` – Screenshot of the dashboard
-
-Made by Aditi Gautam
